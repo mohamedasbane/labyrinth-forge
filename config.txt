@@ -1,0 +1,9 @@
+# A-Maze-ing configuration
+WIDTH=15
+HEIGHT=15
+ENTRY=0,0
+EXIT=14,14
+OUTPUT_FILE=maze.txt
+PERFECT=True
+ANIMATE=True
+DELAY=0.03
